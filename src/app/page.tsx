@@ -5,22 +5,33 @@
 
 import Hero from "@/components/layout/Hero";
 
+
 // ============================================================
 // HOME PAGE
-// Full-page Liquid Glass Background
 // ============================================================
 
 export default function Home() {
   return (
-    <div className="relative isolate min-h-screen">
+    <main className="relative isolate min-h-screen">
 
-      {/* ==================================================
-          FULL-PAGE LIQUID GLASS BACKGROUND
-          Covers the entire website viewport
-      ================================================== */}
+      {/* LIQUID GLASS BACKGROUND */}
+
+      
+
+      {/* HERO SECTION */}
 
       <Hero />
 
-    </div>
+      {/* NEXT SECTIONS */}
+
+      <section id="about">
+        {/* About component */}
+      </section>
+
+      <section id="projects">
+        {/* Projects component */}
+      </section>
+
+    </main>
   );
 }
