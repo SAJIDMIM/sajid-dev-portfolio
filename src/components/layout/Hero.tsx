@@ -391,31 +391,32 @@ export default function Hero() {
               <span className="text-blue-600 dark:text-blue-400"></span>
             </motion.h1>
 
-           {/* Professional Title */}
+            {/* Professional Title */}
 
-<motion.div
-  variants={fadeUp}
-  className="mt-7 flex flex-wrap items-center gap-3"
->
-  <div className="flex items-center gap-2">
-    <Code2
-      size={18}
-      className="text-blue-500 dark:text-blue-400"
-    />
+            <motion.div
+              variants={fadeUp}
+              className="mt-7 flex flex-wrap items-center gap-3"
+            >
+              <div className="flex items-center gap-2">
+                <Code2
+                  size={18}
+                  className="text-blue-500 dark:text-blue-400"
+                />
 
-    <span className="text-sm font text-slate-800 dark:text-slate-200 sm:text-base">
-      Software Engineer
-    </span>
-  </div>
+                <span className="text-sm font text-slate-800 dark:text-slate-200 sm:text-base">
+                  Software Engineer
+                </span>
+              </div>
 
-  <span className="text-slate-400 dark:text-slate-600">
-    |
-  </span>
+              <span className="text-slate-400 dark:text-slate-600">
+                |
+              </span>
 
-  <span className="text-sm font-medium text-slate-600 dark:text-slate-400 sm:text-base">
-    Full-Stack & Mobile Developer
-  </span>
-</motion.div>
+              <span className="text-sm font-medium text-slate-600 dark:text-slate-400 sm:text-base">
+                Full-Stack & Mobile Developer
+              </span>
+            </motion.div>
+
             {/* Description */}
 
             <motion.p
@@ -631,6 +632,7 @@ export default function Hero() {
 
         {/* ====================================================
             SCROLL INDICATOR
+            Click to navigate to About section
         ==================================================== */}
 
         <motion.div
@@ -641,14 +643,22 @@ export default function Hero() {
           }}
           className="absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 md:flex"
         >
-          <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-500">
-            Scroll to explore
-          </span>
+          <Link
+            href="#about"
+            aria-label="Scroll to About section"
+            className="group flex cursor-pointer flex-col items-center gap-2 rounded-xl p-3 transition-all duration-300 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-slate-500 transition-colors group-hover:text-blue-500 dark:text-slate-500 dark:group-hover:text-blue-400">
+              Scroll to explore
+            </span>
 
-          <ArrowDown
-            size={17}
-            className="animate-bounce text-blue-500 dark:text-blue-400"
-          />
+            <ArrowDown
+              size={17}
+              className={`text-blue-500 transition-colors group-hover:text-indigo-500 dark:text-blue-400 ${
+                shouldReduceMotion ? "" : "animate-bounce"
+              }`}
+            />
+          </Link>
         </motion.div>
       </section>
     </>
