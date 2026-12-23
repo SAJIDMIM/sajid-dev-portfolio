@@ -591,6 +591,10 @@ export default function Hero() {
                       alt="Mohomed Sajid"
                       className="absolute inset-0 h-full w-full object-cover object-center"
                       loading="eager"
+                      onError={(event) => {
+                        event.currentTarget.onerror = null;
+                        event.currentTarget.src = "/profile.jpg";
+                      }}
                     />
                   )}
 
