@@ -1,3 +1,4 @@
+
 // ============================================================
 // SAJID.DEV - PORTFOLIO HOMEPAGE
 // Next.js App Router
@@ -7,10 +8,16 @@
 // - Shared atmospheric lighting
 // - Light and dark theme support
 // - Consistent visual identity across sections
+// - Hero, About, Expertise and Projects sections
+// - Spatial 3D Project Carousel
+// - Interactive Project Development Timeline
+// - Live Active / Completed Project Indicators
 // ============================================================
 
 import Hero from "@/components/layout/Hero";
 import About from "@/components/layout/About";
+import Expertise from "@/components/layout/Expertise";
+import Projects from "@/components/layout/Projects";
 
 // ============================================================
 // HOME PAGE
@@ -29,6 +36,7 @@ export default function Home() {
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
       >
+
         {/* BASE ATMOSPHERIC LIGHTING */}
 
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(59,130,246,0.13),transparent_55%)] dark:bg-[radial-gradient(ellipse_at_50%_0%,rgba(37,99,235,0.18),transparent_55%)]" />
@@ -59,6 +67,7 @@ export default function Home() {
         {/* SUBTLE VIGNETTE */}
 
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#F5F8FF]/60 dark:to-[#060914]/60" />
+
       </div>
 
       {/* ======================================================
@@ -73,14 +82,13 @@ export default function Home() {
 
       <About />
 
+      {/* EXPERTISE & EXPERIENCE SECTION */}
+
+      <Expertise />
+
       {/* PROJECTS SECTION */}
 
-      <section
-        id="projects"
-        className="relative scroll-mt-20 py-24 md:py-32"
-      >
-        {/* Projects component */}
-      </section>
+      <Projects />
 
     </main>
   );
